@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>יש לכם חלום ? בונים אותו עם Claude | 4 בקשות להעתקה</title>
+<meta name="description" content="4 צעדים ו-4 בקשות מוכנות להעתקה ל-Claude Code, מהרעיון שיושב אצלכם שנים ועד הדבר הראשון שאפשר להראות.">
+<meta property="og:title" content="יש לכם חלום ? בונים אותו עם Claude">
+<meta property="og:description" content="4 צעדים ו-4 בקשות להעתקה">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guycoful.github.io/build-your-dream/">
+<meta property="og:image" content="https://guycoful.github.io/build-your-dream/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--or:#d97757;--or-d:#a94f31;--ye:#ffd83d;--ink:#1f1e1d;--mut:#5f5a50;--cream:#faf9f5;--line:#e6dfd2;--gr:#13804a;--rd:#c42f2f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Assistant",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:18px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.hero{background:var(--or);overflow:clip}
+.hero .wrap{position:relative;padding-block:36px 40px;min-height:250px}
+.txt{max-width:500px;position:relative;z-index:1}
+h1{font-size:clamp(34px,7vw,54px);line-height:1.1;font-weight:800;letter-spacing:-.5px;text-wrap:balance}
+.box{display:inline-block;background:var(--ye);padding:0 14px;border-radius:12px;margin-top:6px}
+.lead{font-size:20px;font-weight:700;margin-top:16px;line-height:1.4}
+.guy{position:absolute;inset-inline-end:0;bottom:0;height:240px;pointer-events:none}
+.ask{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:20px;margin-top:26px}
+.ask h2{margin:0 0 12px}
+.copy{display:block}
+.cp{display:block;width:100%;font:800 21px "Assistant",system-ui,sans-serif;background:var(--ink);color:#fff;border:0;border-radius:14px;padding:14px 18px;min-block-size:56px;cursor:pointer}
+.cp[data-copied]{background:var(--gr)}
+.cp[data-failed]{background:var(--rd)}
+.tip{display:block;min-height:30px;padding-top:4px;font-weight:700;text-align:center}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3efe6;border-radius:12px;padding:16px;font:17px/1.65 "Assistant",system-ui,sans-serif}
+h2{font-size:clamp(25px,5vw,33px);font-weight:800;line-height:1.2;margin:44px 0 12px;text-wrap:balance}
+.steps{list-style:none;counter-reset:s}
+.steps li{counter-increment:s;background:#fff;border:2px solid var(--line);border-radius:16px;padding:16px 18px;margin:12px 0;display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 14px}
+.steps li:before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--ye);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;grid-row:1/3}
+.steps b{font-size:20px;line-height:1.35;padding-top:5px}
+.steps p{grid-column:2}
+.lim{background:#fff3e8;border-radius:16px;padding:18px 20px}
+.lim p+p{margin-top:10px}
+footer{margin:48px 0 36px;color:var(--mut);font-size:16px;border-top:2px solid var(--line);padding-top:16px}
+@media (max-width:640px){.guy{display:none}.hero .wrap{min-height:0}.ask{padding:16px}}
+
+.need{list-style:none}.need li{padding:12px 0;border-bottom:2px solid var(--line)}.need li:last-child{border:0}
+.ask h2{display:flex;align-items:center;gap:12px;font-size:clamp(24px,5vw,30px)}
+.n{flex:none;width:44px;height:44px;border-radius:50%;background:var(--ye);display:grid;place-items:center;font-size:23px}
+.mine{background:#fff3e8;border-radius:12px;padding:10px 14px;margin:12px 0 16px}
+.fld{display:block;margin:0 0 12px}.fld span{display:block;font-weight:700;margin-bottom:4px}
+.fld input{width:100%;font:18px "Assistant",system-ui,sans-serif;color:var(--ink);background:#fff;border:2px solid var(--mut);border-radius:12px;padding:11px 14px}
+.fld input::placeholder{color:#6b665c;opacity:1}
+[data-bind]{font-weight:700;background:var(--ye);border-radius:6px;padding:0 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.vid{display:block;border-radius:16px;overflow:clip;border:3px solid var(--ink);margin-top:12px;background:var(--ink);color:#fff;text-decoration:none;font-weight:800;font-size:20px}
+.vid img{display:block;width:100%;height:auto}.vid span{display:block;padding:12px 18px;text-align:center}
+a{color:var(--or-d)}.nw{white-space:nowrap}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<div class="txt">
+<h1>יש לכם חלום ?<br><span class="box">בונים אותו עם Claude</span></h1>
+<p class="lead">4 צעדים ו-4 בקשות להעתקה, מהרעיון שיושב אצלכם שנים ועד הדבר הראשון שאפשר להראות.</p>
+</div>
+<img class="guy" src="assets/guy.png" alt="">
+</div></header>
+<main class="wrap">
+<section>
+<h2>מה צריך לפני שמתחילים</h2>
+<ul class="need">
+<li><b>Claude Code.</b> הוא עובד באפליקציה למחשב, בדפדפן ובטרמינל, ודורש מנוי של Claude או חשבון Console. <a href="https://code.claude.com/docs/en/overview">כאן מתקינים</a></li>
+<li><b>תיקייה חדשה וריקה.</b> פותחים בה את Claude Code, וכל מה שייבנה יישמר שם.</li>
+<li><b>דוגמה אחת שאתם אוהבים.</b> סרטון, ספר, אתר או משחק, משהו שגורם לכם להגיד "כזה אני רוצה".</li>
+</ul>
+</section>
+<section class="ask"><h2><span class="n">1</span><span>מספרים <span class="nw">ל-Claude</span> על החלום</span></h2><p>הוא שואל אתכם שאלה אחת בכל פעם, ובסוף כותב עמוד אחד עם הדבר הראשון שבונים. ממלאים כאן 2 שורות, והן נכנסות לבקשה.</p><p class="mine"><b>אצלי:</b> רציתי המשך לסדרת יוטיוב, והדוגמה הייתה 6 הפרקים שכבר היו.</p><label class="fld"><span>החלום שלי</span><input type="text" data-fill="dream" placeholder="למשל: ספר ילדים מאויר על כלבה שמפחדת מרעמים" autocomplete="off"></label><label class="fld"><span>הדוגמה שאני אוהב</span><input type="text" data-fill="ex" placeholder="קישור, שם או קובץ" autocomplete="off"></label><span class="copy"><button type="button" class="cp" command="--copy" commandfor="p1">העתקת בקשה 1</button><span class="tip" role="status"></span></span><pre id="p1">אני חולם כבר שנים ליצור: <span data-bind="dream" data-empty="[החלום שלי במשפט אחד]">[החלום שלי במשפט אחד]</span>
+הדוגמה שאני הכי אוהב היא: <span data-bind="ex" data-empty="[קישור, שם או קובץ]">[קישור, שם או קובץ]</span>
+
+לפני שאתה בונה משהו, תראיין אותי. שאל שאלה אחת בכל פעם וחכה לתשובה שלי, עד 6 שאלות. תברר:
+- בשביל מי זה
+- מה אני אוהב בדוגמה, ומה חייב להיות אחרת אצלי
+- מה כבר יש לי: חומרים, תמונות, הקלטות, תוכנות
+- כמה זמן יש לי בשבוע, וכמה כסף אני מוכן להוציא
+
+בסוף כתוב עמוד אחד בקובץ dream.md:
+1. מה אנחנו בונים, במשפט אחד.
+2. החתיכה הראשונה: דבר אחד קטן ושלם שאפשר להראות למישהו.
+3. מה אתה יכול לעשות לבד, ומה אני צריך להביא.
+4. מה לא עושים עכשיו.
+
+אל תתחיל לבנות לפני שאני מאשר את העמוד.</pre></section>
+<section class="ask"><h2><span class="n">2</span><span>בונים חתיכה אחת עד הסוף</span></h2><p>קראתם את העמוד ואישרתם ? עכשיו בונים רק את הדבר הראשון, עד שאפשר לפתוח אותו ולהראות למישהו.</p><p class="mine"><b>אצלי:</b> פרק אחד של 10 דקות.</p><span class="copy"><button type="button" class="cp" command="--copy" commandfor="p2">העתקת בקשה 2</button><span class="tip" role="status"></span></span><pre id="p2">העמוד מאושר. בנה עכשיו רק את החתיכה הראשונה, עד תוצר שאני יכול לפתוח ולראות.
+
+- לפני שאתה מתקין משהו או משתמש בשירות בתשלום, כתוב לי מה זה, כמה זה עולה ומה החלופה החינמית, וחכה לאישור.
+- לכל עובדה, תאריך וציטוט הבא מקור. אם אין מקור, סמן "לא נמצא מקור" ואל תשלים לבד.
+- השתמש רק בתמונות ובקולות שמותר להשתמש בהם. רשום בקובץ credits.md מאיפה כל אחד ומה הרישיון שלו.
+- תמונה או קול שנוצרו ב-AI, סמן ככאלה.
+
+כשסיימת, פתח את התוצר ובדוק אותו בעצמך. כתוב לי מה בדקת ומה לא הצלחת לבדוק, ותעצור.</pre></section>
+<section class="ask"><h2><span class="n">3</span><span>מתקנים עד שאוהבים</span></h2><p>חוזרים על הצעד הזה כמה פעמים שצריך. כל תיקון נשמר, ולכן לא תצטרכו לבקש אותו שוב.</p><p class="mine"><b>אצלי:</b> מפרק 12 התיאור כולל גם "על מה חלוקים", מה שההיסטוריונים לא מסכימים עליו.</p><label class="fld"><span>מה שאני אוהב</span><input type="text" data-fill="like" placeholder="למשל: הקצב והצבעים" autocomplete="off"></label><label class="fld"><span>מה שלא עובד לי</span><input type="text" data-fill="dis" placeholder="למשל: הטקסט קטן מדי" autocomplete="off"></label><span class="copy"><button type="button" class="cp" command="--copy" commandfor="p3">העתקת בקשה 3</button><span class="tip" role="status"></span></span><pre id="p3">מה שאני אוהב: <span data-bind="like" data-empty="[כתבו כאן]">[כתבו כאן]</span>
+מה שלא עובד לי: <span data-bind="dis" data-empty="[כתבו כאן]">[כתבו כאן]</span>
+
+תקן רק את מה שכתבתי. אחרי התיקון השווה את התוצר לדוגמה שנתתי בהתחלה, וכתוב לי ב-3 שורות מה עדיין חסר לעומתה.
+כל תיקון שלי שנכון גם להמשך, הוסף לקובץ rules.md, כדי שלא אצטרך לחזור עליו.</pre></section>
+<section class="ask"><h2><span class="n">4</span><span>ממשיכים לכל השאר</span></h2><p>הדרך שעבדה הופכת להוראות קבועות, וכל חתיכה חדשה נבנית לפיהן.</p><p class="mine"><b>אצלי:</b> עוד 10 סרטונים באותו עיצוב.</p><span class="copy"><button type="button" class="cp" command="--copy" commandfor="p4">העתקת בקשה 4</button><span class="tip" role="status"></span></span><pre id="p4">החתיכה הראשונה גמורה. קרא את dream.md ואת rules.md, וכתוב מהם הוראות עבודה קבועות: סדר הפעולות, העיצוב, הבדיקות, ומה חייב לעבור לאישור שלי. שמור אותן כסקיל בפרויקט הזה.
+
+אחר כך בנה את החתיכה השנייה לפי ההוראות האלה.
+בסוף השווה בין 2 החתיכות, כתוב לי מה יצא שונה ולמה, ותעצור.</pre></section>
+
+<section>
+<h2>מה הבאתי מבחוץ</h2>
+<ul class="need">
+<li><b>קול:</b> <a href="https://elevenlabs.io">ElevenLabs</a>. הקריינות מסונתזת על בסיס הקול שלי.</li>
+<li><b>תמונות:</b> <a href="https://commons.wikimedia.org">Wikimedia Commons</a>. לכל תמונה יש רישיון משלה, ובודקים אותו לפני שמשתמשים.</li>
+<li><b>מפות:</b> <a href="https://www.naturalearthdata.com">Natural Earth</a>. המפות נחלת הכלל, ומותר להשתמש בהן בלי לבקש רשות.</li>
+</ul>
+</section>
+<section>
+<h2>לפני שמפרסמים</h2>
+<ul class="need">
+<li>פתחתם בעצמכם את המקורות של העובדות החשובות.</li>
+<li>מותר לכם להשתמש בכל תמונה, קול ומוזיקה, והקרדיט כתוב.</li>
+<li>מה שנוצר ב-AI מסומן.</li>
+<li>אם זה המשך ליצירה של מישהו אחר, השם שלו כתוב, וכתוב שההמשך לא רשמי.</li>
+</ul>
+</section>
+<section>
+<h2>ככה זה יצא אצלי</h2>
+<a class="vid" href="https://www.youtube.com/watch?v=sGAN7G3EZdU"><img src="assets/ep7.jpg" width="960" height="540" loading="lazy" alt="התמונה של פרק 7, מבבל לספרד"><span>לצפייה בפרק 7 ביוטיוב</span></a>
+<p style="margin-top:12px">זה המשך עצמאי ולא רשמי ל<a href="https://www.youtube.com/playlist?list=PLEREG-oChOzAusmCfk579R1BBK7b6f44j">סדרה "קיצור תולדות העם היהודי" של ערוץ "איך - ככה"</a>. שם נמצאים פרקים 1 עד 6.</p>
+</section>
+<section>
+<h2>וככה נראה חלום אחר</h2>
+<div class="vid"><img src="assets/nova.jpg" width="1280" height="650" loading="lazy" alt="עמוד מספר ילדים: כלבה לבנה מכסה את האוזניים בזמן רעם, ולידה 8 שורות בחרוזים"></div>
+<p style="margin-top:12px">זה עמוד ראשון של ספר ילדים על כלבה שמפחדת מרעמים. הוא נוצר בבדיקה של הבקשות, אחרי צעד 3: בהתחלה הכלבה הייתה חומה והאותיות קטנות, ותיקון אחד שינה את שתיהן.</p>
+</section>
+<section>
+<h2>מה חשוב לדעת</h2>
+<div class="lim">
+<p>הבקשות נכתבו בשביל המדריך הזה. ב-30.12.2026 הורצו כל ה-4 ב-Claude Code, פעם אחת, על חלום לדוגמה ועם תשובות מומצאות: ספר ילדים. יצאו משם עמוד אחד שתוקן, סקיל ועמוד שני באותו סגנון. בפרויקט אחר התוצאה תהיה שונה.</p>
+<p>פרויקט גדול צורך הרבה מהמכסה. אני ניצלתי לסדרה את המכסה הכפולה של Claude ואת הקרדיטים שלי ב-ElevenLabs.</p>
+</div>
+</section>
+<footer>גיא כהן, דצמבר 2026</footer>
+</main>
+<script>
+const timers=new WeakMap();let last='';
+function report(b,ok){
+  const tip=b.nextElementSibling;clearTimeout(timers.get(b));
+  b.removeAttribute('data-copied');b.removeAttribute('data-failed');
+  let m=ok?'הועתק, עכשיו מדביקים בכלי שלכם':'לא הועתק, סמנו את הטקסט והעתיקו ידנית';if(m===last)m+='\u00A0';last=m;
+  tip.textContent='';b.setAttribute(ok?'data-copied':'data-failed','');
+  requestAnimationFrame(()=>tip.textContent=m);
+  timers.set(b,setTimeout(()=>{b.removeAttribute('data-copied');b.removeAttribute('data-failed');tip.textContent=''},4000));
+}
+function legacyCopy(text){
+  const prev=document.activeElement,f=Object.assign(document.createElement('textarea'),{value:text});
+  f.setAttribute('readonly','');f.style.cssText='position:fixed;inset-block-start:0;opacity:0';
+  document.body.append(f);f.select();
+  try{return document.execCommand('copy')}finally{f.remove();prev?.focus({preventScroll:true})}
+}
+async function copy(b,t){
+  const text=t.innerText.trim();
+  try{
+    try{await navigator.clipboard.writeText(text)}catch{if(!legacyCopy(text))throw new Error('copy')}
+    report(b,true);
+  }catch{report(b,false)}
+}
+if('CommandEvent' in window){
+  document.addEventListener('command',e=>{if(e.command==='--copy')copy(e.source,e.target)},true);
+}else{
+  document.addEventListener('click',e=>{const b=e.target.closest('button[command="--copy"]');if(b){const t=document.getElementById(b.getAttribute('commandfor'));if(t)copy(b,t)}});
+}
+
+document.addEventListener('input',e=>{const k=e.target.dataset&&e.target.dataset.fill;if(!k)return;
+  const s=document.querySelector('[data-bind="'+k+'"]'),v=e.target.value.trim();s.textContent=v||s.dataset.empty});
+</script>
+</body>
+</html>
